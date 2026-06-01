@@ -1,22 +1,22 @@
-House Price Prediction
+# House Price Prediction
 
-Project Overview
+## Project Overview
 
 This machine learning project predicts house prices using property features such as area and number of bedrooms.
 
-Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
 - Scikit-learn
 
-Features
+## Features
 
 - Data preprocessing
 - Train-test split
 - Linear Regression model
 - House price prediction
 
-Author
+## Author
 
 Rahul Pandey
